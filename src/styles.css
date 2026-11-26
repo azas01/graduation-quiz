@@ -256,71 +256,97 @@
     color:#a78342;
 }
 
-.invitation-emblem:has(.university-logo) {
-  width: 76px;
-  height: 76px;
+/* University logo */
+.invitation-emblem:has(.university-logo){
+    width:76px;
+    height:76px;
 }
 
-.university-logo {
-  width: 76px;
-  height: 76px;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto;
-}
-
-.invitation-university{
-    font-size:9px;
-    letter-spacing:.12em;
-    text-transform:uppercase;
-    color:#5c6571;
-    margin:0 auto 13px;
-}
-
-.ornament{
-    font-size:9px;
-    letter-spacing:.13em;
-    color:#b28d4d;
-    margin:14px 0;
-}
-
-.invitation-degree{
-    font-size:10px;
-    letter-spacing:.2em;
-    color:#92713a;
-    margin:0 0 7px;
-}
-
-.invitation-name{
-    font-size:clamp(21px,5vw,27px);
-    color:#172a49;
-    margin:0;
-    line-height:1.15;
-}
-
-.invitation-major{
-    font-size:10px;
-    letter-spacing:.18em;
-    text-transform:uppercase;
-    color:#727a84;
-    margin:9px 0;
-}
-
-.invitation-invite-title{
-    font-family:'Playfair Display',serif;
-    font-size:21px;
-    color:#172a49;
-    margin:17px 0 9px;
-}
-
-.invitation-message{
-    max-width:400px;
+.university-logo{
+    width:76px;
+    height:76px;
+    object-fit:contain;
+    display:block;
     margin:0 auto;
-    color:#5c6571;
-    font-size:12px;
-    line-height:1.8;
 }
 
+/* Parking information */
+.invitation-extra-info{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-top:22px;
+    padding:14px 16px;
+    text-align:left;
+    border:1px solid rgba(196,154,80,.3);
+    border-radius:8px;
+    background:rgba(196,154,80,.06);
+}
+
+.extra-info-icon{
+    color:#b88b38;
+    flex-shrink:0;
+    padding-top:2px;
+}
+
+.extra-info-content{
+    flex:1;
+    min-width:0;
+}
+
+.extra-info-content strong{
+    display:block;
+    margin-bottom:6px;
+    color:#b88b38;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:1.2px;
+}
+
+.extra-info-content p{
+    margin:0;
+    font-size:13px;
+    line-height:1.8;
+    white-space:pre-line;
+    color:#263954;
+}
+
+/* Contact information */
+.invitation-contact{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin-top:22px;
+    padding:14px;
+    border-top:1px solid rgba(196,154,80,.3);
+    border-bottom:1px solid rgba(196,154,80,.3);
+    color:#b88b38;
+    text-align:left;
+}
+
+.invitation-contact div{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    color:#263954;
+}
+
+.invitation-contact span{
+    color:#b88b38;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.invitation-contact a{
+    color:inherit;
+    font-size:15px;
+    font-weight:600;
+    text-decoration:none;
+}
+
+/* Event details */
 .invitation-details{
     max-width:390px;
     margin:23px auto 0;
@@ -347,33 +373,129 @@
 
 .detail-row strong{
     font-size:12px;
+    font-weight:700;
 }
 
 .detail-row span{
     font-size:11px;
     color:#737b85;
     line-height:1.5;
+    font-weight:400;
+}
+
+/* Stable font weights for mobile browsers */
+.invitation-card,
+.detail-row,
+.extra-info-content,
+.invitation-contact{
+    font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;
+}
+
+.extra-info-content strong,
+.detail-row strong,
+.invitation-contact span,
+.invitation-contact a{
+    font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;
+    font-weight:700;
+}
+
+.extra-info-content p,
+.detail-row span{
+    font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;
+    font-weight:400;
+}
+
+.hero-title,
+.result-title,
+.question-title,
+.cipher-text,
+.score-display,
+.invitation-name,
+.invitation-player-name,
+.invitation-invite-title,
+.invitation-closing{
+    font-family:'Playfair Display',Georgia,'Times New Roman',serif;
+}
+
+.invitation-university{
+    margin:0 auto 13px;
+    color:#5c6571;
+    font-size:9px;
+    font-weight:500;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+}
+
+.ornament{
+    margin:14px 0;
+    color:#b28d4d;
+    font-size:9px;
+    letter-spacing:.13em;
+}
+
+.invitation-degree{
+    margin:0 0 7px;
+    color:#92713a;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.2em;
+}
+
+.invitation-name{
+    margin:0;
+    color:#172a49;
+    font-family:'Playfair Display',Georgia,'Times New Roman',serif;
+    font-size:clamp(21px,5vw,27px);
+    font-weight:500;
+    line-height:1.15;
+}
+
+.invitation-major{
+    margin:9px 0;
+    color:#727a84;
+    font-size:10px;
+    font-weight:500;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+}
+
+.invitation-invite-title{
+    margin:17px 0 9px;
+    color:#172a49;
+    font-family:'Playfair Display',Georgia,'Times New Roman',serif;
+    font-size:21px;
+    font-weight:600;
+}
+
+.invitation-message{
+    max-width:400px;
+    margin:0 auto;
+    color:#5c6571;
+    font-size:12px;
+    line-height:1.8;
 }
 
 .invitation-closing{
-    font-family:'Playfair Display',serif;
-    font-style:italic;
-    font-size:13px;
-    color:#7b6338;
     margin:19px 0 0;
+    color:#7b6338;
+    font-family:'Playfair Display',Georgia,'Times New Roman',serif;
+    font-size:13px;
+    font-style:italic;
+    font-weight:500;
 }
 
 .map-button{
-    margin:16px auto 0;
     display:inline-flex;
     align-items:center;
     gap:9px;
+    margin:16px auto 0;
+    padding:12px 18px;
     color:var(--gold-light);
+    border:1px solid rgba(214,170,81,.45);
     font-size:9px;
+    font-weight:700;
     letter-spacing:.13em;
     text-decoration:none;
-    border:1px solid rgba(214,170,81,.45);
-    padding:12px 18px;
 }
 
 .reset-button{
@@ -381,13 +503,62 @@
     align-items:center;
     gap:7px;
     margin:15px auto 0;
-    background:none;
     border:0;
+    background:none;
     color:#8795a8;
     font-size:10px;
+    font-weight:500;
 }
 
 .reset-button:hover{
     color:var(--gold-light);
 }
-@media(min-width:700px){.main-content{padding-top:48px;padding-bottom:55px}.welcome-screen{padding:35px 0}.hero-emblem{margin-top:48px}.content-screen{padding:15px 0}.invitation-screen{max-width:650px}.card-inner-border{padding:35px 25px 32px}}@media(max-width:420px){.card-inner-border{padding:25px 14px 23px}.invitation-university{font-size:8px}.invitation-invite-title{font-size:19px}.invitation-message{font-size:11px}}@media(prefers-color-scheme:dark){:root{--gold:#d6aa51;--gold-light:#ead29b;--cream:#f8f5ed;--muted:#aeb8c8;--line:rgba(234,210,155,.22)}body{background:#101e35;color:#f8f5ed}button{color:#f8f5ed}a{color:var(--gold)}.app-shell{background:radial-gradient(ellipse at 50% 42%,#1c3152 0%,#142541 42%,#101e35 100%)}.site-header,.site-footer{border-color:rgba(255,255,255,.08)}.brand-mark{color:var(--cream)}.brand-sub{color:#8996a9}}
+@media(min-width:700px){
+    .main-content{
+        padding-top:48px;
+        padding-bottom:55px;
+    }
+
+    .invitation-screen{
+        max-width:650px;
+    }
+
+    .card-inner-border{
+        padding:36px 45px 32px;
+    }
+}
+
+@media(max-width:420px){
+    .card-inner-border{
+        padding:25px 14px 23px;
+    }
+
+    .invitation-university{
+        font-size:8px;
+    }
+
+    .invitation-invite-title{
+        font-size:19px;
+    }
+
+    .invitation-message{
+        font-size:11px;
+    }
+
+    .invitation-extra-info,
+    .invitation-contact,
+    .invitation-details{
+        margin-left:0;
+        margin-right:0;
+    }
+
+    .detail-row strong{
+        font-size:11px;
+    }
+
+    .detail-row span,
+    .extra-info-content p{
+        font-size:11px;
+    }
+}
+@media(prefers-color-scheme:dark){:root{--gold:#d6aa51;--gold-light:#ead29b;--cream:#f8f5ed;--muted:#aeb8c8;--line:rgba(234,210,155,.22)}body{background:#101e35;color:#f8f5ed}button{color:#f8f5ed}a{color:var(--gold)}.app-shell{background:radial-gradient(ellipse at 50% 42%,#1c3152 0%,#142541 42%,#101e35 100%)}.site-header,.site-footer{border-color:rgba(255,255,255,.08)}.brand-mark{color:var(--cream)}.brand-sub{color:#8996a9}}
