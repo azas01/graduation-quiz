@@ -1,5 +1,7 @@
 :root{
-    font-family:'DM Sans',sans-serif;
+    font-family:'Be Vietnam Pro',Arial,sans-serif;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
     color:#f8f5ed;
     background:#101e35;
     font-synthesis:none;
@@ -389,92 +391,3 @@
     color:var(--gold-light);
 }
 @media(min-width:700px){.main-content{padding-top:48px;padding-bottom:55px}.welcome-screen{padding:35px 0}.hero-emblem{margin-top:48px}.content-screen{padding:15px 0}.invitation-screen{max-width:650px}.card-inner-border{padding:35px 25px 32px}}@media(max-width:420px){.card-inner-border{padding:25px 14px 23px}.invitation-university{font-size:8px}.invitation-invite-title{font-size:19px}.invitation-message{font-size:11px}}@media(prefers-color-scheme:dark){:root{--gold:#d6aa51;--gold-light:#ead29b;--cream:#f8f5ed;--muted:#aeb8c8;--line:rgba(234,210,155,.22)}body{background:#101e35;color:#f8f5ed}button{color:#f8f5ed}a{color:var(--gold)}.app-shell{background:radial-gradient(ellipse at 50% 42%,#1c3152 0%,#142541 42%,#101e35 100%)}.site-header,.site-footer{border-color:rgba(255,255,255,.08)}.brand-mark{color:var(--cream)}.brand-sub{color:#8996a9}}
-
-
-.invitation-emblem:has(.university-logo) {
-  width: 76px;
-  height: 76px;
-}
-
-.university-logo {
-  width: 76px;
-  height: 76px;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto;
-}
-
-.invitation-extra-info {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  margin-top: 22px;
-  padding: 14px 16px;
-  text-align: left;
-  border: 1px solid rgba(196, 154, 80, 0.3);
-  border-radius: 8px;
-  background: rgba(196, 154, 80, 0.06);
-}
-
-.extra-info-icon {
-  color: #b88b38;
-  flex-shrink: 0;
-  padding-top: 2px;
-}
-
-.extra-info-content {
-  flex: 1;
-  min-width: 0;
-}
-
-.extra-info-content strong {
-  display: block;
-  margin-bottom: 6px;
-  color: #b88b38;
-  font-size: 11px;
-  letter-spacing: 1.2px;
-}
-
-.extra-info-content p {
-  margin: 0;
-  font-size: 13px;
-  line-height: 1.8;
-  white-space: pre-line;
-  color: inherit;
-}
-
-/* Contact information */
-.invitation-contact {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
-  margin-top: 22px;
-  padding: 14px;
-  border-top: 1px solid rgba(196, 154, 80, 0.3);
-  border-bottom: 1px solid rgba(196, 154, 80, 0.3);
-  color: #b88b38;
-  text-align: left;
-}
-
-.invitation-contact div {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.invitation-contact span {
-  font-size: 10px;
-  letter-spacing: 1px;
-}
-
-.invitation-contact a {
-  color: inherit;
-  font-size: 15px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.invitation-contact a:hover {
-  text-decoration: underline;
-}
