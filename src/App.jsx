@@ -67,14 +67,14 @@ export default function App() {
       </header>
       <div className="main-content" id="top">
         <AnimatePresence mode="wait">
-          {progress.screen === 'welcome' && <WelcomeScreen key="welcome" onStart={start} hasProgress={hasProgress}/>}
+          {progress.screen === 'welcome' && <WelcomeScreen key="welcome" playerName={progress.playerName} onNameChange={(playerName) => updateProgress({ playerName })} onStart={start} hasProgress={hasProgress}/>}
           {progress.screen === 'quiz' && <QuizScreen key={`quiz-${progress.questionIndex}`} questions={questions} questionIndex={progress.questionIndex} answers={progress.answers} onAnswer={answerQuestion} onNext={nextQuestion}/>}
           {progress.screen === 'result' && <ResultScreen key="result" score={score} total={questions.length} onContinue={() => updateProgress({ screen: 'cipher' })}/>}
           {progress.screen === 'cipher' && <CipherScreen key="cipher" attempts={progress.cipherAttempts} onAttempt={() => updateProgress({ cipherAttempts: progress.cipherAttempts + 1 })} onSolved={solveCipher}/>}
-          {progress.screen === 'invitation' && progress.cipherSolved && <InvitationScreen key="invitation" invitation={invitation} onReset={reset}/>}
+          {progress.screen === 'invitation' && progress.cipherSolved && <InvitationScreen key="invitation" invitation={invitation} playerName={progress.playerName} onReset={reset}/>}
         </AnimatePresence>
       </div>
-      <footer className="site-footer"><span>{screenTitle}</span><span>MADE WITH ♡ FOR A SPECIAL DAY</span></footer>
+      <footer className="site-footer"><span>{screenTitle}</span><span>MADE WITH LOVE FOR A SPECIAL DAY</span></footer>
     </main>
   )
 }

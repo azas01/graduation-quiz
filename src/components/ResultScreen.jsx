@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Award } from 'lucide-react'
 
 export default function ResultScreen({ score, total, onContinue }) {
-  const message = score === total ? 'Bạn đúng là người hiểu tôi nhất!' : score >= Math.ceil(total * 0.6) ? 'Bạn cũng hiểu tôi khá nhiều đấy!' : 'Có vẻ chúng ta cần thêm nhiều dịp gặp nhau rồi!'
+  const message = score === total ? 'Chơi với nhau lâu cỡ đó hiểu tui z là tốt' : score >= Math.ceil(total * 0.6) ? 'Mém tí thành người dưng' : 'Có vẻ chúng ta không thân nhau đến vậy'
   return (
     <motion.section className="screen result-screen" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }}>
       <div className="result-seal"><Award size={35} strokeWidth={1.3}/></div>

@@ -2,6 +2,7 @@ const STORAGE_KEY = 'graduation-challenge-progress-v2'
 
 export const initialProgress = {
   screen: 'welcome',
+  playerName: '',
   questionIndex: 0,
   answers: {},
   cipherSolved: false,

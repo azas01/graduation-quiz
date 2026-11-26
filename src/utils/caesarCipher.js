@@ -1,6 +1,6 @@
 export const CIPHER_SHIFT = 9
-export const CIPHER_MESSAGE = 'BNN HXD JC CQN LNANVXWH!'
-export const CIPHER_ANSWER = 'SEE YOU AT THE CEREMONY!'
+export const CIPHER_MESSAGE = 'HXD JAN RWERCNM CX VH PAJMDJCRXW'
+export const CIPHER_ANSWER = 'YOU ARE INVITED TO MY GRADUATION'
 
 export function normalizeAnswer(value) {
   return value
